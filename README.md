@@ -4,6 +4,8 @@
 
 ## To-Dos
 - remove Bouquet of Lies as a way to apply Lethality
+- add ss skip
+- add double leap
 
 
 
